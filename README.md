@@ -1,142 +1,88 @@
-# zeba-khan
-Personal Bio
-👋 Hi, I’m Zeba Khan
+# Hey there! 👋 I'm Zeba Khan
 
-💻 Full Stack Software Engineer | Java • Python • Spring Boot • Angular • React
-🌍 Mumbai, India | Remote-friendly
-🚀 Passionate about building scalable web applications & automation solutions
+🚀 Full Stack Developer | Java • Python • Spring Boot • Angular • React  
+📍 Mumbai, India | Open to Remote Opportunities  
 
-👩‍💻 About Me
+I love building clean, scalable web applications and automating workflows that actually make life easier. From crafting intuitive UIs to designing solid backends, I enjoy working across the entire tech stack and constantly learning new things.
 
-I’m a dynamic and motivated Full Stack Software Engineer with hands-on experience in designing, developing, and implementing web applications using Java technologies. I enjoy working across the stack—from intuitive front-end interfaces to robust back-end systems—and I adapt quickly to new tools and technologies in fast-paced environments.
+---
 
-I also have experience in Robotic Process Automation (RPA), optimizing workflows and delivering efficient, maintainable automation solutions.
+## 🛠️ Tech I Work With
 
-🛠️ Tech Stack
-Languages
+### Languages
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 
-Java
+### Frontend
+![Angular](https://img.shields.io/badge/AngularJS-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-JavaScript
+### Backend & DB
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
 
-TypeScript
+---
 
-Frontend
+## 💼 What I’ve Worked On
 
-AngularJS
+### 👩‍💻 Software Engineer — AutomationEdge (Remote Work)
+**Feb 2025 – May 2025**
 
-React
+- Built and optimized **RPA solutions** to improve business efficiency  
+- Created detailed automation documentation for easy maintenance  
+- Supported and enhanced deployed bots  
+- Followed RPA best practices and explored emerging automation trends  
 
-HTML5, CSS3, Bootstrap
+---
 
-Backend
+## 🚀 Featured Projects
 
-Spring Boot
+### 🍔 Jiffy – Food Order App
+- Full-stack application using **Spring Boot & AngularJS**
+- Restaurant onboarding, dish management, and user ordering
+- Location-based restaurant browsing
+- Clean UI with responsive design
 
-REST APIs
+### 🎵 Music App (Spotify Clone)
+- Secure authentication
+- Playlist creation & management
+- Performance optimization for smooth playback
+- Scalable backend architecture
 
-JSON
+---
 
-Databases
+## 🎓Education
 
-MySQL
+- PGP – Full Stack Software Engineering | NIIT (2024)
+- TELC Prüfung - German Language (B1)
+- MBA – Operations Management | Kohinoor Business School  
+- B.Tech – Electronics Engineering | MPSTME  
 
-PostgreSQL
+## 📊 GitHub Stats
 
-MongoDB
+![Zeba's GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight)
 
-Tools & Platforms
+---
 
-Postman
+## 🌱 A Little More About Me
 
-Git & GitHub
+- 🏆 Rising Star Award – 2022  
+- 🌍 Multilingual: English, Hindi, German, French  
+- 🤖 Interested in automation & scalable systems  
+- 🎧 Music + coding = productivity
 
-AutomationEdge (RPA)
+---
 
-💼 Experience
-Software Engineer
+📫 **Let’s connect:**  
+- LinkedIn: https://linkedin.com/in/zeba-khan-a83802190  
+- Email: zebaamk@gmail.com
 
-AutomationEdge — Remote
-📅 Feb 2025 – May 2025
 
-Designed and implemented RPA solutions to improve process efficiency
 
-Created comprehensive documentation for automation workflows
 
-Provided ongoing support and maintenance for deployed bots
-
-Followed RPA best practices and stayed updated with industry trends
-
-Adapted quickly to new tools, technologies, and project requirements
-
-🚀 Projects
-🍔 Jiffy Food Order App
-
-Tech: Spring Boot, JavaScript, AngularJS, MySQL
-
-Built responsive UI for enhanced user experience
-
-Designed database schemas and optimized data flow
-
-Merchant features: restaurant registration, verification, dish management
-
-User features: authentication, location-based browsing, order history
-
-Refactored code for better maintainability and scalability
-
-🎵 Music App (Spotify Clone)
-
-Tech: Java, Spring Boot, Frontend Frameworks
-
-Implemented secure authentication for users
-
-Users can browse songs and play music after login
-
-Playlist creation, deletion, and customization
-
-Optimized performance by resolving bottlenecks
-
-Wrote scalable, maintainable code for long-term stability
-
-🎓 Education
-
-PGP – Full Stack Software Engineering
-NIIT Institute, Haryana (2024)
-
-MBA (Operations Management)
-Kohinoor Business School, Mumbai
-CGPA: 5.20 / 7
-
-B.Tech – Electrical & Electronics Engineering
-Mukesh Patel School of Technology Management & Engineering, Mumbai
-CGPA: 2.88 / 4 (72%)
-
-🏆 Achievements
-
-🏅 AutomationEdge - successfully completed intermediate RPA certification
-
-🏅 Rising Star 2022 – Best Performer Award
-
-✅ Built a complete Food Order Application
-
-🎧 Developed a Spotify-like Music Application
-
-🌍 TELC German Certification (A2), Switzerland
-
-🎤 Anchored & Quizmaster – Business Quiz (Business Standard, KBS)
-
-🌐 Languages
-
-English – Proficient (C2)
-
-Hindi – Proficient (C2)
-
-German – Intermediate (B1)
-
-French – Intermediate (B1)
-
-📫 Let’s Connect
-
-Email: zebaamk@gmail.com
-
-LinkedIn: linkedin.com/in/zeba-khan-a83802190
